@@ -4,8 +4,9 @@
 FlowTrack is a web-based project management portal that helps customers submit project requests and track progress, while administrators manage customers, bookings, and project activities.
 
 ## 🌐 Live Websites
-- 👤 **Customer Website:** [Visit FlowTrack User Portal](https://your-user-website-url)
-- 🛠️ **Admin Website:** [Visit FlowTrack Admin Portal](https://your-admin-website-url)
+- 👤 [Customer Website](PASTE_USER_WEBSITE_URL_HERE)
+- 🛠️ [Admin Website](PASTE_ADMIN_WEBSITE_URL_HERE)
+
 ## ✨ Features
 - Customer Registration and Login
 - Submit Project Requests
